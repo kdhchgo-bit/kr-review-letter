@@ -1,0 +1,1796 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <borderFills>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="1" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="2" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="none" hatchColor="#FF000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="3" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="4" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="SOLID" width="0.12 mm" color="#000000"/>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="6" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.12 mm" color="#000000"/>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="9" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="#DFEAF5" hatchColor="#000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="10" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="#A0BEE0" hatchColor="#000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="11" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="#437FC1" hatchColor="#000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="12" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="#214368" hatchColor="#000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="16" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:imgBrush mode="TOTAL">
+          <hc:img binaryItemIDRef="image1" bright="0" contrast="0" effect="REAL_PIC" alpha="0"/>
+        </hc:imgBrush>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="21" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:imgBrush mode="TOTAL">
+          <hc:img binaryItemIDRef="image2" bright="0" contrast="0" effect="REAL_PIC" alpha="0"/>
+        </hc:imgBrush>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="22" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:imgBrush mode="TOTAL">
+          <hc:img binaryItemIDRef="image3" bright="0" contrast="0" effect="REAL_PIC" alpha="0"/>
+        </hc:imgBrush>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="24" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="DASH" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="DASH" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="DASH" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="DASH" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+    </hh:borderFill>
+  </borderFills>
+  <table key="JC01" role="빈 배치틀" id="1915212457" zOrder="6" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="2" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="45077" widthRelTo="ABSOLUTE" height="6335" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="283" right="283" top="283" bottom="283"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="1" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="22539" height="6335" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="1" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="22538" height="6335" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC02" role="표지 제목띠" id="1915212462" zOrder="4" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="7" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="45120" widthRelTo="ABSOLUTE" height="10147" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="283" right="283" top="283" bottom="283"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="12" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="11" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="10" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="9" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="45120" height="8802" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="DISTRIBUTE" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="10" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="11" colAddr="0" rowAddr="5" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="12" colAddr="0" rowAddr="6" colSpan="1" rowSpan="1" width="45120" height="215" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC03" role="CI·기관명" id="1915212463" zOrder="5" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="1" colCnt="2" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="21667" widthRelTo="ABSOLUTE" height="4434" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="COLUMN" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="140" right="140" top="140" bottom="140"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="140" right="140" top="140" bottom="140"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="6" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="5721" height="4079" left="141" right="141" top="141" bottom="141" vertAlign="CENTER" picture="1">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="6" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="15946" height="4079" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="DISTRIBUTE" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC04" role="절 제목" id="160000003" zOrder="16" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="39361" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="34215" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC05" role="시설 현황" id="160000009" zOrder="23" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="4" colCnt="8" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="9416" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="0" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="5" rowAddr="0" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="6" rowAddr="0" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="7" rowAddr="0" colSpan="1" rowSpan="1" width="5146" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="1" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="5" rowAddr="1" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="6" rowAddr="1" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="7" rowAddr="1" colSpan="1" rowSpan="1" width="5146" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="2" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="5" rowAddr="2" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="6" rowAddr="2" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="7" rowAddr="2" colSpan="1" rowSpan="1" width="5146" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="6548" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="3" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="5" rowAddr="3" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="6" rowAddr="3" colSpan="1" rowSpan="1" width="5145" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="7" rowAddr="3" colSpan="1" rowSpan="1" width="5146" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC06" role="조사별 비교" id="160000068" zOrder="24" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="8" colCnt="5" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="20049" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="11226" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="0" colSpan="1" rowSpan="1" width="8886" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="11226" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="1" colSpan="1" rowSpan="1" width="8886" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="11226" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="2" colSpan="1" rowSpan="1" width="8886" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="11226" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="3" colSpan="1" rowSpan="1" width="8886" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="11226" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="4" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="4" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="4" colSpan="1" rowSpan="1" width="8886" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="5" colSpan="1" rowSpan="1" width="11226" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="5" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="5" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="5" colSpan="1" rowSpan="1" width="8887" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="5" colSpan="1" rowSpan="1" width="8886" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="6" colSpan="1" rowSpan="1" width="11226" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="6" colSpan="1" rowSpan="1" width="8887" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="6" colSpan="1" rowSpan="1" width="8887" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="6" colSpan="1" rowSpan="1" width="8887" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="6" colSpan="1" rowSpan="1" width="8886" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="7" colSpan="1" rowSpan="1" width="11226" height="3729" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="7" colSpan="1" rowSpan="1" width="8887" height="3729" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="7" colSpan="1" rowSpan="1" width="8887" height="3729" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="7" colSpan="1" rowSpan="1" width="8887" height="3729" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="7" colSpan="1" rowSpan="1" width="8886" height="3729" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC07" role="의견 상자" id="160000135" zOrder="25" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="15516" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="15450" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC08" role="절 제목" id="160000144" zOrder="17" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="40641" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="35495" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC09" role="등급별 구성비" id="160000150" zOrder="26" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="5" colCnt="4" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="14498" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="7484" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="13096" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="13096" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="13097" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="7484" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="13096" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="13096" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="13097" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="7484" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="13096" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="13096" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="13097" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="7484" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="13096" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="13096" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="13097" height="3000" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="7484" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="13096" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="4" colSpan="1" rowSpan="1" width="13096" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="4" colSpan="1" rowSpan="1" width="13097" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC10" role="개량방안별 사업비" id="160000197" zOrder="27" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="6" colCnt="5" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="16494" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="7016" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="8419" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="0" colSpan="1" rowSpan="1" width="7952" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="7016" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="8419" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="1" colSpan="1" rowSpan="1" width="7952" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="7016" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="8419" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="2" colSpan="1" rowSpan="1" width="7952" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="7016" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="8419" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="3" colSpan="1" rowSpan="1" width="7952" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="7016" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="4" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="4" colSpan="1" rowSpan="1" width="8419" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="4" colSpan="1" rowSpan="1" width="7952" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="5" colSpan="1" rowSpan="1" width="7016" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="5" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="5" colSpan="1" rowSpan="1" width="11693" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="5" colSpan="1" rowSpan="1" width="8419" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="5" colSpan="1" rowSpan="1" width="7952" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC11" role="의견 상자" id="160000254" zOrder="28" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="12380" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="24" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="12380" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC12" role="절 제목" id="160000263" zOrder="14" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="36348" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="31202" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC13" role="재질별 집계" id="160000269" zOrder="29" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="5" colCnt="4" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="12330" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="10290" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="14031" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="10290" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="14031" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="10290" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="14031" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="10290" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="14031" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="10290" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="4" colSpan="1" rowSpan="1" width="11226" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="4" colSpan="1" rowSpan="1" width="14031" height="2466" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC14" role="재질·구경별 상세" id="160000316" zOrder="30" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="10" colCnt="5" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="22400" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="0" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="5" width="8419" height="11200" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="1" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="2" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="3" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="4" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="4" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="4" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="5" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="5" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="5" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="5" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="6" colSpan="1" rowSpan="2" width="8419" height="4480" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="6" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="6" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="6" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="6" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="7" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="7" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="7" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="7" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="8" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="8" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="8" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="8" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="8" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="9" colSpan="2" rowSpan="1" width="16838" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="9" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="9" colSpan="1" rowSpan="1" width="9355" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="9" colSpan="1" rowSpan="1" width="11225" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC15" role="의견 상자" id="160000389" zOrder="31" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="4457" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="4457" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC16" role="절 제목" id="160000397" zOrder="15" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46746" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="41600" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC17" role="도면틀" id="160000401" zOrder="32" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="2" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="28450" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="2100" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="46773" height="0" left="500" right="500" top="500" bottom="500" vertAlign="TOP" picture="1">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC18" role="도면틀" id="160000407" zOrder="33" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="2" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="28450" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="2100" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="46773" height="0" left="500" right="500" top="500" bottom="500" vertAlign="TOP" picture="1">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC19" role="의견 상자" id="160000413" zOrder="34" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="6160" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="4360" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC20" role="절 제목" id="160000420" zOrder="10" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46746" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="41600" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC21" role="도면틀" id="160000424" zOrder="35" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="2" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="28450" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="2100" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="46773" height="0" left="500" right="500" top="500" bottom="500" vertAlign="TOP" picture="1">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC22" role="도면틀" id="160000430" zOrder="36" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="2" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="28450" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="2100" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="46773" height="0" left="500" right="500" top="500" bottom="500" vertAlign="TOP" picture="1">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC23" role="의견 상자" id="160000436" zOrder="37" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="8140" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="24" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="6340" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC24" role="절 제목" id="160000444" zOrder="9" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="41208" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="36062" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC25" role="단계별 수행체계도" id="160000449" zOrder="38" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="8" colCnt="10" cellSpacing="0" borderFillIDRef="2" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="41979" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="2" rowSpan="1" width="14359" height="5024" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="2" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="1871" height="5024" left="40" right="40" top="120" bottom="120" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="4" rowSpan="1" width="14313" height="5024" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="2" colAddr="7" rowAddr="0" colSpan="1" rowSpan="1" width="1871" height="5024" left="40" right="40" top="120" bottom="120" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="8" rowAddr="0" colSpan="2" rowSpan="1" width="14359" height="5024" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="2" colAddr="0" rowAddr="1" colSpan="10" rowSpan="1" width="46773" height="2133" left="40" right="40" top="120" bottom="120" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="4" rowSpan="1" width="22451" height="10629" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="2" colAddr="4" rowAddr="2" colSpan="2" rowSpan="1" width="1871" height="10629" left="40" right="40" top="120" bottom="120" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="6" rowAddr="2" colSpan="4" rowSpan="1" width="22451" height="10629" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="2" colAddr="0" rowAddr="3" colSpan="10" rowSpan="1" width="46773" height="2133" left="40" right="40" top="120" bottom="120" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="10" rowSpan="1" width="46773" height="1750" left="240" right="240" top="120" bottom="120" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="5" colSpan="1" rowSpan="1" width="11693" height="5013" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="5" colSpan="4" rowSpan="1" width="11693" height="5013" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="5" rowAddr="5" colSpan="4" rowSpan="1" width="11694" height="5013" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="9" rowAddr="5" colSpan="1" rowSpan="1" width="11693" height="5013" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="2" colAddr="0" rowAddr="6" colSpan="10" rowSpan="1" width="46773" height="2133" left="40" right="40" top="120" bottom="120" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="7" colSpan="10" rowSpan="1" width="46773" height="4469" left="240" right="240" top="120" bottom="120" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC26" role="의견 상자" id="160000520" zOrder="39" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="12400" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="10400" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC27" role="첨부 제목" id="160000528" zOrder="12" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="31495" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="5900" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="23588" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC28" role="법령·지침 대조" id="160000533" zOrder="40" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="4" colCnt="3" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="32836" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="6548" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="14967" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="25258" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="6548" height="12009" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="14967" height="12009" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="25258" height="12009" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="6548" height="8049" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="14967" height="8049" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="25258" height="8049" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="6548" height="10029" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="14967" height="10029" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="25258" height="10029" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC29" role="의견 상자" id="160000580" zOrder="41" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="24100" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="22480" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC30" role="첨부 제목" id="160000590" zOrder="13" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="42916" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="5900" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="35009" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC31" role="재질별 평가항목 행렬" id="160000595" zOrder="42" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="13" colCnt="5" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="29760" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="13096" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="8419" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="8419" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="8419" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="0" colSpan="1" rowSpan="1" width="8420" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="1" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="2" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="3" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="4" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="4" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="4" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="5" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="5" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="5" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="5" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="5" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="6" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="6" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="6" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="6" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="6" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="7" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="7" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="7" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="7" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="7" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="8" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="8" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="8" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="8" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="8" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="9" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="9" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="9" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="9" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="9" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="10" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="10" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="10" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="10" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="10" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="11" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="11" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="11" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="11" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="11" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="12" colSpan="1" rowSpan="1" width="13096" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="12" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="12" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="12" colSpan="1" rowSpan="1" width="8419" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="12" colSpan="1" rowSpan="1" width="8420" height="2240" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC32" role="의견 상자" id="160000687" zOrder="43" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="4743" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="4743" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC33" role="보정계수·점수 병렬표" id="160000693" zOrder="44" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="5" colCnt="4" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="19463" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="7951" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="8887" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="11226" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="18709" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="7951" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="8887" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="11226" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="18709" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="7951" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="8887" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="11226" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="18709" height="4089" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="7951" height="3598" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="8887" height="3598" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="2" width="11226" height="7196" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="2" width="18709" height="7196" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="7951" height="3598" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="8887" height="3598" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC34" role="첨부 제목" id="160000739" zOrder="8" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="41782" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="5900" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="33875" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC35" role="안전계수 판정" id="160000790" zOrder="45" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="4" colCnt="3" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="16714" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="9355" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="13096" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="24322" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="9355" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="13096" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="24322" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="9355" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="13096" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="24322" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="9355" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="13096" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="24322" height="4655" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC36" role="재질·등급별 정량 판정" id="160000835" zOrder="46" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="7" colCnt="5" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="20160" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="6548" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="3742" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="5613" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="23386" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="0" colSpan="1" rowSpan="1" width="7484" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="3" width="6548" height="8640" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="3742" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="5613" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="23386" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="1" colSpan="1" rowSpan="1" width="7484" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="3742" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="5613" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="23386" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="2" colSpan="1" rowSpan="1" width="7484" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="3742" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="5613" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="23386" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="3" colSpan="1" rowSpan="1" width="7484" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="1" rowSpan="3" width="6548" height="8640" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="3742" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="4" colSpan="1" rowSpan="1" width="5613" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="4" colSpan="1" rowSpan="1" width="23386" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="4" colSpan="1" rowSpan="1" width="7484" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="5" colSpan="1" rowSpan="1" width="3742" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="5" colSpan="1" rowSpan="1" width="5613" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="5" colSpan="1" rowSpan="1" width="23386" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="5" colSpan="1" rowSpan="1" width="7484" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="6" colSpan="1" rowSpan="1" width="3742" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="6" colSpan="1" rowSpan="1" width="5613" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="6" colSpan="1" rowSpan="1" width="23386" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="4" rowAddr="6" colSpan="1" rowSpan="1" width="7484" height="2880" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="JC37" role="의견 상자" id="160000896" zOrder="47" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="12480" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="12480" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+</catalog>

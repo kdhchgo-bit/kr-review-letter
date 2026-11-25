@@ -1,0 +1,465 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog>
+  <borderFills>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="1" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="3" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="4" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="SOLID" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="SOLID" width="0.12 mm" color="#000000"/>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="6" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.1 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.12 mm" color="#000000"/>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="9" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="#DFEAF5" hatchColor="#000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="10" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="#A0BEE0" hatchColor="#000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="11" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="#437FC1" hatchColor="#000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="12" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:winBrush faceColor="#214368" hatchColor="#000000" alpha="0"/>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="16" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:imgBrush mode="TOTAL">
+          <hc:img binaryItemIDRef="image1" bright="0" contrast="0" effect="REAL_PIC" alpha="0"/>
+        </hc:imgBrush>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="21" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:imgBrush mode="TOTAL">
+          <hc:img binaryItemIDRef="image2" bright="0" contrast="0" effect="REAL_PIC" alpha="0"/>
+        </hc:imgBrush>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" xmlns:hc="http://www.hancom.co.kr/hwpml/2011/core" id="22" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="NONE" width="0.12 mm" color="#000000"/>
+      <hc:fillBrush>
+        <hc:imgBrush mode="TOTAL">
+          <hc:img binaryItemIDRef="image3" bright="0" contrast="0" effect="REAL_PIC" alpha="0"/>
+        </hc:imgBrush>
+      </hc:fillBrush>
+    </hh:borderFill>
+    <hh:borderFill xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" id="24" threeD="0" shadow="0" centerLine="NONE" breakCellSeparateLine="0">
+      <hh:slash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:backSlash type="NONE" Crooked="0" isCounter="0"/>
+      <hh:leftBorder type="DASH" width="0.12 mm" color="#000000"/>
+      <hh:rightBorder type="DASH" width="0.12 mm" color="#000000"/>
+      <hh:topBorder type="DASH" width="0.12 mm" color="#000000"/>
+      <hh:bottomBorder type="DASH" width="0.12 mm" color="#000000"/>
+      <hh:diagonal type="SOLID" width="0.1 mm" color="#000000"/>
+    </hh:borderFill>
+  </borderFills>
+  <table key="HD01" role="빈 배치틀" id="1915212457" zOrder="6" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="2" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="45077" widthRelTo="ABSOLUTE" height="6335" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="283" right="283" top="283" bottom="283"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="1" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="22539" height="6335" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="1" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="22538" height="6335" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="RIGHT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD02" role="표지 제목띠" id="1915212462" zOrder="4" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="7" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="45120" widthRelTo="ABSOLUTE" height="10147" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="283" right="283" top="283" bottom="283"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="12" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="11" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="10" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="9" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="45120" height="8802" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="DISTRIBUTE" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="10" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="11" colAddr="0" rowAddr="5" colSpan="1" rowSpan="1" width="45120" height="226" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="12" colAddr="0" rowAddr="6" colSpan="1" rowSpan="1" width="45120" height="215" left="510" right="510" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD03" role="CI·기관명" id="1915212463" zOrder="5" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="1" colCnt="2" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="21667" widthRelTo="ABSOLUTE" height="5219" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="COLUMN" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="140" right="140" top="140" bottom="140"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="140" right="140" top="140" bottom="140"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="6" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="5721" height="4079" left="141" right="141" top="141" bottom="141" vertAlign="CENTER" picture="1">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="6" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="15946" height="4079" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="DISTRIBUTE" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD04" role="절 제목" id="150000001" zOrder="19" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="20646" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="15500" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD05" role="검토 개요 상자" id="2110783119" zOrder="15" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="9520" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="8125" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD06" role="기존·금회 면적 비교" id="2110783119" zOrder="14" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="1" rowCnt="6" colCnt="4" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="16494" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="13773" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="1" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="0" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="1" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="1" colSpan="1" rowSpan="1" width="13773" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="1" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="2" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="2" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="2" colSpan="1" rowSpan="1" width="13773" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="2" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="3" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="3" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="3" colSpan="1" rowSpan="1" width="13773" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="3" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="4" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="4" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="4" colSpan="1" rowSpan="1" width="13773" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="4" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="5" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="1" rowAddr="5" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="2" rowAddr="5" colSpan="1" rowSpan="1" width="13773" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="3" rowAddr="5" colSpan="1" rowSpan="1" width="11000" height="2749" left="80" right="80" top="80" bottom="80" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD07" role="법정 기준 상자" id="2110783119" zOrder="8" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="12040" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="9123" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD08" role="절 제목" id="150000040" zOrder="17" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="20646" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="15500" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD09" role="기존 도면틀" id="2110783119" zOrder="13" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="2" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="31628" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="2200" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="46773" height="0" left="500" right="500" top="500" bottom="500" vertAlign="TOP" picture="1">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD10" role="금회 도면틀" id="1245333811" zOrder="22" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="2" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="31628" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="2200" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="1" colSpan="1" rowSpan="1" width="46773" height="0" left="500" right="500" top="500" bottom="500" vertAlign="TOP" picture="1">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD11" role="절 제목" id="150000048" zOrder="18" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="20646" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="15500" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD12" role="법령 인용 상자" id="2110783119" zOrder="10" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="13151" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="24" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="13151" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD13" role="법령 인용 상자" id="2110783119" zOrder="9" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="17010" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="24" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="17010" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD14" role="절 제목" id="150000061" zOrder="16" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="CELL" repeatHeader="1" rowCnt="1" colCnt="3" cellSpacing="0" borderFillIDRef="4" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="20646" widthRelTo="ABSOLUTE" height="2698" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="0"/>
+    <row>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="16" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="3139" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="CENTER" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="21" colAddr="1" rowAddr="0" colSpan="1" rowSpan="1" width="15500" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+      <cell name="" header="0" hasMargin="0" protect="0" editable="0" dirty="0" borderFillIDRef="22" colAddr="2" rowAddr="0" colSpan="1" rowSpan="1" width="2007" height="2698" left="141" right="141" top="141" bottom="141" vertAlign="CENTER">
+        <align horizontal="JUSTIFY" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD15" role="종합 의견 상자" id="2110783119" zOrder="12" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="10255" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="10255" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+  <table key="HD16" role="종합 의견 상자" id="2110783119" zOrder="11" numberingType="TABLE" textWrap="TOP_AND_BOTTOM" textFlow="BOTH_SIDES" lock="0" dropcapstyle="None" pageBreak="NONE" repeatHeader="0" rowCnt="1" colCnt="1" cellSpacing="0" borderFillIDRef="3" noAdjust="0">
+    <hp:sz xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" width="46773" widthRelTo="ABSOLUTE" height="19406" heightRelTo="ABSOLUTE" protect="0"/>
+    <hp:pos xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" treatAsChar="1" affectLSpacing="0" flowWithText="1" allowOverlap="0" holdAnchorAndSO="0" vertRelTo="PARA" horzRelTo="PARA" vertAlign="TOP" horzAlign="LEFT" vertOffset="0" horzOffset="0"/>
+    <hp:outMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="0" right="0" top="0" bottom="350"/>
+    <hp:inMargin xmlns:hp="http://www.hancom.co.kr/hwpml/2011/paragraph" left="510" right="510" top="141" bottom="141"/>
+    <row>
+      <cell name="" header="0" hasMargin="1" protect="0" editable="0" dirty="0" borderFillIDRef="3" colAddr="0" rowAddr="0" colSpan="1" rowSpan="1" width="46773" height="19406" left="500" right="500" top="500" bottom="500" vertAlign="TOP">
+        <align horizontal="LEFT" vertical="BASELINE"/>
+      </cell>
+    </row>
+  </table>
+</catalog>
