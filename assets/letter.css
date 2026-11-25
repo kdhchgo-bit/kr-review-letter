@@ -243,3 +243,9 @@ table.rep-table :is(th,td), .tbl-bullet-list > li, .wf-list > li { overflow-wrap
 figure { margin: 4mm 0; } figure img { display: block; max-width: 100%; margin: auto; }
 figcaption { text-align: center; font-size: 11pt; margin-top: 2mm; }
 
+.sec-banner .sec-num, .sec-banner .sec-title-bar { font-size: 16pt; font-weight: 800; }
+main > h3 { margin: 1.55rem 0 .4em .5rem; }
+main > h4 { margin-inline-start: 1rem; }
+main > p:not(.table-unit), main > ul { margin-inline-start: 1.5rem; }
+main table + :is(p:not(.table-unit), ul) { margin-block-start: 1.55rem; }
+table.rep-table .item-label { text-align: center; vertical-align: middle; }
