@@ -249,3 +249,4 @@ main > h4 { margin-inline-start: 1rem; }
 main > p:not(.table-unit), main > ul { margin-inline-start: 1.5rem; }
 main table + :is(p:not(.table-unit), ul) { margin-block-start: 1.55rem; }
 table.rep-table .item-label { text-align: center; vertical-align: middle; }
+main ul > li, main .tbl-bullet-list > li, main .wf-list > li { line-height: 1.8; }
