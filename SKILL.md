@@ -19,6 +19,10 @@ HTML은 [레터 원형](assets/letter.html)과 [스타일시트](assets/letter.c
 
 완성본을 실제 인쇄 크기로 열어 CI, 제목 수준, 불렛 두 번째 줄, 긴 어절·숫자와 단위, 병합 경계, 다음 쪽 표 머리와 잘림을 확인한다. 표 안쪽 글씨와 주석도 11pt 이상인지 확인한다. 한글 납품물은 한글에서 다시 열고 병합된 셀과 인쇄 페이지를 확인한다.
 
+## 자동 조판
+
+원고를 [letter.json](references/letter-schema.md)으로 쓰면 `python -I scripts/build.py <원고폴더> <출력폴더>`가 이 양식대로 HTML(단일 파일)·HWPX·삽도 JPG를 만들고, GPKG가 있으면 QGZ도 만든다. 원자료 폴더 여러 개를 병렬로 원고화하고 한 번에 조판하는 절차와 한글 글꼴·라이브러리 주의사항은 [작업 절차](references/workflow.md)에 있다. 조판 후 `scripts/hwp2pdf.py`로 한글 출력본을, `scripts/preview_html.py`로 HTML 인쇄본을 확인한다.
+
 ## 개조식 윤문
 
 초안과 수정본 모두 [레터 윤문 기준](editing.md)을 적용한다. 본문, 표 설명, 삽도 캡션까지 점검하고 수량과 판정 기준을 원고와 대조한다.

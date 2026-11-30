@@ -1,0 +1,57 @@
+# letter.json 원고 스키마
+
+`scripts/build.py`가 읽는 원고 형식이다. 원고 폴더 하나에 레터 하나를 둔다.
+
+```
+<원고폴더>/
+├─ letter.json
+├─ figs/*.jpg     삽도 (가로 2400px 이상, 흰 배경)
+└─ gis/*.gpkg     좌표가 있는 자료일 때만. qgz 프로젝트가 이 레이어를 참조한다
+```
+
+## 최상위 필드
+
+| 필드 | 필수 | 설명 |
+|---|---|---|
+| project | ○ | 표지 사업명 (예: ○○배수지 기본 및 실시설계용역) |
+| agency | ○ | 표지 하단 기관명 (예: ○○시). 한글에서는 글자 사이를 띄워 조판함 |
+| ci |  | 기관 심벌 이미지 경로. 원고폴더 기준 상대경로 또는 절대경로. 비우면 기관명만 표시 |
+| title | ○ | 표지 제목이자 파일명 (`검토레터_<title>`) |
+| date |  | 표지 연월. 비우면 조판한 날의 연월 |
+| sections | ○ | 절 목록 |
+| gis |  | qgz 생성용 레이어 정보 |
+| sources, worklog |  | 근거 파일 목록과 작업 기록. 본문에는 출력하지 않음 |
+
+## sections
+
+```json
+{"num": "2.0", "title": "검토 내용", "blocks": [ ... ]}
+```
+
+| type | 필드 | 출력 |
+|---|---|---|
+| h3 | text | 항 제목 14pt |
+| h4 | text | 세부 항목 12pt |
+| p | text | 본문 문단 |
+| bullets | items[] | 불렛 목록 (내어쓰기, 줄간격 180%) |
+| box | style(`solid`/`alert`), title, items[] | 의견 상자. alert는 연적색 |
+| table | header[], rows[][], align[], widths[], unit, row_class[], note | 수치·설명표 |
+| figure | src, caption | 2행 1열 도면틀 (그림 + 캡션) |
+
+- table.align: `c` 중앙, `l` 왼쪽, `r` 오른쪽. widths는 비율(합계 무관).
+- table.row_class: 행마다 `null`, `"total"`(합계, 회청색), `"highlight"`(판정 강조, 연적색).
+- 셀 안 줄바꿈은 `\n`.
+- 그림 번호는 레터 전체에서 1부터 순차로 캡션에 직접 쓴다: `그림 1. 대상과 표시 내용`.
+
+## gis
+
+```json
+{"crs": "EPSG:5186", "note": "좌표계 추정 근거",
+ "layers": [{"path": "gis/boundary.gpkg", "name": "부지경계", "color": "#d62728", "width": 0.6}]}
+```
+
+- GPKG 안의 레이어를 모두 등록하고, 점·선·면에 맞는 단일 심벌을 지정한다.
+- OpenStreetMap XYZ 배경을 함께 넣는다. 경로는 qgz 기준 상대경로(`./gis/...`)다.
+- 국내 도면 좌표는 대부분 EPSG:5186(중부원점 GRS80)이다. 구 도면은 EPSG:5181·5174일 수 있으니 기준점 하나를 경위도로 바꿔 실제 위치와 대조한다.
+
+전체 예시는 [examples/sample/letter.json](../examples/sample/letter.json).
