@@ -30,14 +30,14 @@ NOT_X_BUT_Y_PATTERNS = [
     re.compile(r"\b(?:it'?s\s+)?not\s+(?:just|only|merely)?\s*[^.!?\n]{1,60},?\s+(?:but|it'?s)\s+", re.IGNORECASE),
 ]
 
-# LT-1: 확장자 언급. 도메인·버전 소수점 오탐을 줄이기 위해 알려진 확장자만 본다.
+# LT-1: 확장자 언급. 한글 조사(와/를/에서)가 바로 붙어도 검출되게 \b 대신 영숫자 부정 전방탐색을 쓴다.
 LT1_EXT_RE = re.compile(
-    r"\.(?:dxf|dwg|pdf|hwp|hwpx|hwt|xls|xlsx|xlsm|csv|inp|rpt|gpkg|qgz|qgs|shp|shx|dbf|nwd|rvt|net|pgp|png|jpg|jpeg|tif|tiff)\b",
+    r"\.(?:dxf|dwg|pdf|hwp|hwpx|hwt|xls|xlsx|xlsm|csv|inp|rpt|gpkg|qgz|qgs|shp|shx|dbf|nwd|rvt|net|pgp|png|jpg|jpeg|tif|tiff)(?![A-Za-z0-9])",
     re.IGNORECASE,
 )
 # 파일명처럼 보이는 토큰: 슬래시/역슬래시 포함 + 확장자, 또는 한글+확장자
 LT1_PATH_RE = re.compile(
-    r"(?:[\w가-힣\-()\[\]]+[\\/])?[\w가-힣\-()\[\]]+\.(?:dxf|dwg|pdf|hwp|hwpx|xls|xlsx|gpkg|qgz|png|jpg|jpeg)\b",
+    r"(?:[\w가-힣\-()\[\]]+[\\/])?[\w가-힣\-()\[\]]+\.(?:dxf|dwg|pdf|hwp|hwpx|xls|xlsx|gpkg|qgz|png|jpg|jpeg)(?![A-Za-z0-9])",
     re.IGNORECASE,
 )
 
