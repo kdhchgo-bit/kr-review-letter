@@ -1,6 +1,6 @@
 ---
 name: kr-review-letter
-description: 지자체·기관용 한국어 기술검토 레터를 진천·합덕 샘플 양식으로 작성하거나 HTML·HWPX 표를 재현할 때 사용한다. A4 표지, CI, 제목 단계, 불렛 내어쓰기와 편집 가능한 비교표·판정표·도면틀을 구성한다. 원자료 폴더를 주면 원고(letter.json)를 쓰고 HTML·HWPX·QGZ 조판까지 한다.
+description: 지자체·기관용 한국어 기술검토 레터를 진천·합덕 샘플 양식으로 작성하거나 HTML·HWPX 표를 재현할 때 사용한다. A4 표지, CI, 제목 단계, 불렛 내어쓰기와 편집 가능한 비교표·판정표·도면틀을 구성한다. 원자료 폴더를 주면 원고(letter.json)를 쓰고 HTML·HWPX·QGZ 조판까지 한다. 윤문은 korean-yunmun 기반으로 HB-1/HB-2와 LT-1(파일명)/LT-2(엑셀셀)/LT-3(좌표계) 금지를 적용하고 scripts/verify_letter.py로 검증한다.
 ---
 
 # 지자체 기술검토 레터
@@ -25,7 +25,7 @@ HTML은 [레터 원형](assets/letter.html)과 [스타일시트](assets/letter.c
 
 ## 개조식 윤문
 
-초안과 수정본 모두 [레터 윤문 기준](editing.md)을 적용한다. 본문, 표 설명, 삽도 캡션까지 점검하고 수량과 판정 기준을 원고와 대조한다.
+초안과 수정본 모두 [레터 윤문 기준](editing.md)을 적용한다. [korean-yunmun](https://github.com/kdhchgo-bit/korean-yunmun) 4단계(스캔 → 교정 → 검증 → 출력)를 따르고, HB-1(가운뎃점 나열 0회)/HB-2(부정 대조 0회)와 LT-1(상세 파일명·확장자 금지)/LT-2(엑셀 셀 금지)/LT-3(좌표계 특정 금지)을 지킨다. 본문, 표 설명, 삽도 캡션까지 점검하고 수량과 판정 기준을 원고와 대조한다. `python scripts/verify_letter.py --letter <원고폴더>/letter.json`으로 검증한다.
 
 ## 삽도 조판과 단위
 
