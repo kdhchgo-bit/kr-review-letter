@@ -10,7 +10,8 @@
 1. 폴더의 파일을 모두 나열하고 원자료를 읽는다. 원본은 읽기 전용으로 두고 변환은 복사본으로 한다.
 2. 검토 목적 → 현황·검토 내용 → 검토 결과 및 의견 순으로 [letter.json](letter-schema.md)을 쓴다. 3~5개 절, 표지 제외 A4 3~6쪽.
 3. 삽도를 `figs/`에, 좌표가 있으면 대상 객체를 `gis/*.gpkg`로 저장한다.
-4. [윤문 기준](../editing.md)을 적용한다. 원자료에서 확인한 수치만 쓰고, 확인 못 한 것은 본문에 "확인 필요"로 적는다.
+4. [윤문 기준](../editing.md)을 적용한다. 원자료에서 확인한 수치만 쓰고, 확인 못 한 것은 본문에 "확인 필요"로 적는다. [korean-yunmun](https://github.com/kdhchgo-bit/korean-yunmun) 4단계(스캔 → 교정 → 검증 → 출력)를 따르고, HB-1/HB-2와 LT-1(상세 파일명·확장자 금지)/LT-2(엑셀 셀 금지)/LT-3(좌표계 특정 금지)을 지킨다. 본문 후보가 나오면 `python scripts/verify_letter.py --letter <원고폴더>/letter.json`으로 검사한다.
+5. 제출 본문에는 상세 파일명(.dxf/.pdf 등), 엑셀 셀(C57 등), 좌표계 특정 표기(EPSG:5186 등)를 쓰지 않는다. 정확한 파일·셀·좌표 근거는 `sources`, `worklog`, `gis.note`에만 남긴다.
 
 에이전트에게 줄 지시에는 이 문서와 스키마, 담당 폴더, 폴더 특성(어떤 파일을 읽어 무엇을 비교할지) 한두 줄을 넣는다.
 
@@ -38,11 +39,12 @@ python -I scripts/build.py <원고폴더> <출력폴더>
 ## 3. 확인
 
 ```
+python scripts/verify_letter.py --letter <원고폴더>/letter.json
 python -I scripts/hwp2pdf.py <출력폴더>/*.hwpx     # 한글로 열어 PDF 저장, 쪽수 출력
 python -I scripts/preview_html.py <출력폴더>        # Edge로 A4 출력, 앞 4쪽 PNG
 ```
 
-표지 CI·기관명, 절 제목 띠, 표 테두리와 단위, 그림과 캡션이 같은 쪽에 있는지, 글꼴이 명조로 나오는지 본다.
+표지 CI·기관명, 절 제목 띠, 표 테두리와 단위, 그림과 캡션이 같은 쪽에 있는지, 글꼴이 명조로 나오는지 본다. 검증은 HB-1/HB-2/LT-1/LT-2/LT-3 0건, 변경률 30% 이하 권장·50% 미만 필수다.
 
 ## 환경과 주의사항
 
