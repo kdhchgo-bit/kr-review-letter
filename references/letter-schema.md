@@ -42,6 +42,7 @@
 - table.row_class: 행마다 `null`, `"total"`(합계, 회청색), `"highlight"`(판정 강조, 연적색).
 - 셀 안 줄바꿈은 `\n`.
 - 그림 번호는 레터 전체에서 1부터 순차로 캡션에 직접 쓴다: `그림 1. 대상과 표시 내용`.
+- 본문(sections)에는 상세 파일명·확장자(.dxf/.pdf 등), 엑셀 셀(C57 등), 좌표계 특정 표기(EPSG:5186 등)를 쓰지 않는다. 자세한 금지 기준은 [윤문 기준](../editing.md) LT-1/2/3을 본다.
 
 ## gis
 
@@ -53,5 +54,6 @@
 - GPKG 안의 레이어를 모두 등록하고, 점·선·면에 맞는 단일 심벌을 지정한다.
 - OpenStreetMap XYZ 배경을 함께 넣는다. 경로는 qgz 기준 상대경로(`./gis/...`)다.
 - 국내 도면 좌표는 대부분 EPSG:5186(중부원점 GRS80)이다. 구 도면은 EPSG:5181·5174일 수 있으니 기준점 하나를 경위도로 바꿔 실제 위치와 대조한다.
+- `crs`와 `note`는 QGZ 조판용 내부 값이다. 본문·표·캡션·주석에는 출력하지 않는다. 좌표 근거는 `gis.note`와 `worklog`에만 남긴다([윤문 기준](../editing.md) LT-3).
 
 전체 예시는 [examples/sample/letter.json](../examples/sample/letter.json).
